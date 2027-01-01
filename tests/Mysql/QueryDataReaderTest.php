@@ -14,7 +14,7 @@ final class QueryDataReaderTest extends BaseQueryDataReaderTestCase
     {
         return [
             [
-                'SELECT * FROM `customer` LIMIT 2, 18446744073709551615',
+                'SELECT * FROM `customer` LIMIT 18446744073709551615 OFFSET 2',
             ],
         ];
     }
